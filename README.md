@@ -11,7 +11,7 @@ merah menyala selama pemanas hidup, dan LCD menampilkan kelembapan,
 suhu, serta status pemanas (ON/OFF).
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://www.youtube.com/shorts/CeKLNW4QPxM
 
 ## Komponen
 
